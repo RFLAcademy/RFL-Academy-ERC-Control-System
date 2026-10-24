@@ -99,8 +99,6 @@ while True:
 #     stop_drive(BL)
 #     wait(2)
 
-    # Stop all motors at the end
-stop_all()
 #////////////////////////////////////////////////// MANAUL CONTROL SECTION/////////////////////////////////////////////////
 # REMOVE COMMENT FROM BELOW LINE FOR REMOTE CONTROLL AND PUT ABOVE MANUAL CONTROL SECTION IN COMMENT
 #     if key("UP"):
