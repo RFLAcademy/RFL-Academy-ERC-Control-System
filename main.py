@@ -14,9 +14,11 @@ while True:
 #     FL(speed=40)
 #     wait(1)
 #     stop_drive(FL)
-    # Wait until START button is pressed
    
-    #if sensor_3() == 1
+    #if sensor_3() == 1:
+        led_on()
+        wait(1)                      
+        led_off()
        
     #else:
         #stop_drive(FW)
